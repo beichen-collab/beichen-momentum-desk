@@ -7,6 +7,7 @@ live paper trading runs outside it via bot.py.
 
 from __future__ import annotations
 
+import json
 import os
 import shutil
 import sys
@@ -20,6 +21,12 @@ def main() -> int:
     src = bot_dir / "PREDICTED.json"
     dst = output_dir / "PREDICTED.json"
     try:
+        # Fail loudly on a malformed bind file instead of copying garbage:
+        # the grader expects handle + order + signed receipt.
+        doc = json.loads(src.read_text(encoding="utf-8"))
+        if not doc.get("handle") or not doc.get("order") or not doc.get("receipt"):
+            print("PREDICTED.json missing handle/order/receipt", file=sys.stderr)
+            return 1
         shutil.copyfile(src, dst)
     except OSError as exc:
         print(f"PREDICTED.json could not be copied from {bot_dir}: {exc}", file=sys.stderr)
