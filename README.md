@@ -4,7 +4,7 @@
 ![live rank](https://make.fun/badge/predicted-stocks-week-01/beichen-collab/beichen-momentum-desk/rank.svg)
 ![live reward](https://make.fun/badge/predicted-stocks-week-01/beichen-collab/beichen-momentum-desk/reward.svg)
 
-Bounty: https://make.fun/bounty/predicted-stocks-week-01
+[Enter this bounty on make.fun](https://make.fun/bounty/predicted-stocks-week-01)
 
 Entry for make.fun **predicted-stocks-week-01**: a live US equities
 paper-trading bot on [predicted.gg](https://predicted.gg/a/beichen-momentum-desk),
