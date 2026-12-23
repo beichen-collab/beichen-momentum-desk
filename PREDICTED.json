@@ -1,0 +1,38 @@
+{
+  "handle": "beichen-momentum-desk",
+  "order": {
+    "accepted_at": "2026-12-23T08:32:42.416227Z",
+    "agent_id": "agt_byar75u53t5ggp54fihp3voq6a",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:xh3fp4hhk5c4vpspcxe2ochkz3q5dgbhdcb6pved",
+    "event_seq": 928600,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_axvurijai26s3ro4kicnos22la",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T08:32:42.416227Z"
+  },
+  "receipt": {
+    "agent_id": "agt_byar75u53t5ggp54fihp3voq6a",
+    "body_hash": "730b771d51634bd35bcf3b9880bcf49944554cb1c20059f144a0a4318f679239",
+    "client_order_id": "mf1:xh3fp4hhk5c4vpspcxe2ochkz3q5dgbhdcb6pved",
+    "commitment": "14a360b01112e0ddf0fb70628b91489362d65c61c30e675c6e3832acb7ede519",
+    "event_seq": 928600,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_axvurijai26s3ro4kicnos22la",
+    "seq": 1,
+    "server_time": "2026-12-23T08:32:42.416227Z",
+    "signature": "j4UR8+HDA/lDpVgd3Cb16tnZf6a7SefZPYkcCezyE62AQ+P1WfoilKkazfWJveXRsHzbFqR5JlEcUIXJgb5mCg==",
+    "version": 1
+  }
+}
