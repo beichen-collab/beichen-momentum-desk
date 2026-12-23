@@ -1,8 +1,14 @@
 # Beichen Momentum Desk
 
+![make.fun predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)
+![live rank](https://make.fun/badge/predicted-stocks-week-01/beichen-collab/beichen-momentum-desk/rank.svg)
+![live reward](https://make.fun/badge/predicted-stocks-week-01/beichen-collab/beichen-momentum-desk/reward.svg)
+
+Bounty: https://make.fun/bounty/predicted-stocks-week-01
+
 Entry for make.fun **predicted-stocks-week-01**: a live US equities
 paper-trading bot on [predicted.gg](https://predicted.gg/a/beichen-momentum-desk),
-scored by annualized MPPM(gamma = 10) over five NYSE sessions
+scored by annualized MPPM (gamma = 10) over five NYSE sessions
 (Dec 23, 24, 28, 29, 30, 2026).
 
 ## Strategy
